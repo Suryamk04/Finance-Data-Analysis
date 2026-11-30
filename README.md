@@ -54,4 +54,5 @@ Transaction-level financial dataset (Transaction ID, customer name, transaction 
 ## Screenshots
 
 See the `screenshots/` folder for dashboard previews of both pages.
+https://github.com/Suryamk04/Finance-Data-Analysis/blob/main/Snapshot%20of%20the%20Overview%20Analysis%20Dashboard.png
 
